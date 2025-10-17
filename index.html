@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espaço Ruys | Estética High-End</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-Sn0xNrxj9U1FVLtZL1NVr7DiIP9N6byN1Nsx3Rp3XIan+FJxuxMxDPZWS9Vyhi3F7S3Uz7Dnk2a1JpN96T+4g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+    <header class="top-bar">
+        <div class="brand">
+            <div class="brand-logo">
+                <span class="brand-icon"><i class="fa-solid fa-spa"></i></span>
+            </div>
+            <div class="brand-text">
+                <p class="brand-name">Espaço Ruys</p>
+                <p class="brand-tagline">Estética high-end personalizada</p>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <a href="#inicio" class="nav-link active">Início</a>
+            <a href="#servicos" class="nav-link">Serviços</a>
+            <a href="#avaliacoes" class="nav-link">Avaliações</a>
+            <a href="#faq" class="nav-link">FAQ</a>
+        </nav>
+        <div class="nav-cta">
+            <a class="btn-gradient" href="https://wa.me/+55 11 96766-2019" target="_blank" rel="noopener">Agende uma consulta</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="hero-kicker">Bem-vinda ao seu momento</p>
+                <h1 class="hero-title">A beleza que vai até <span>Você</span></h1>
+                <p class="hero-copy">Planejamos cada experiência para nutrir seu bem-estar e revelar o melhor da sua beleza natural. Nossa equipe oferece protocolos exclusivos, tecnologia de ponta e um atendimento acolhedor em cada detalhe.</p>
+                <div class="hero-actions">
+                    <a class="btn-gradient" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Agendar agora</a>
+                    <a class="btn-outline" href="#servicos">Conheça os serviços</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://wa.me/5500000000000" class="social-icon" aria-label="WhatsApp" target="_blank" rel="noopener">
+                        <img src="imgs/whatsapp.png" alt="Ícone do WhatsApp">
+                    </a>
+                    <a href="https://instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener">
+                        <img src="imgs/instagram.png" alt="Ícone do Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com" class="social-icon" aria-label="TikTok" target="_blank" rel="noopener">
+                        <img src="imgs/tiktok.png" alt="Ícone do TikTok">
+                    </a>
+                </div>
+            </div>
+            <div class="hero-gallery">
+                <div class="gallery-card card-xl">
+                    <img src="https://images.unsplash.com/photo-1585241645927-c7aa0d7c1fcd?auto=format&fit=crop&w=800&q=80" alt="Tratamento facial">
+                </div>
+                <div class="gallery-card card-md">
+                    <img src="https://images.unsplash.com/photo-1599059425959-dfbd51d7be3f?auto=format&fit=crop&w=400&q=80" alt="Massagem relaxante">
+                </div>
+                <div class="gallery-card card-sm">
+                    <img src="https://images.unsplash.com/photo-1603349206295-dde7f4bc40b5?auto=format&fit=crop&w=400&q=80" alt="Cuidados com a pele">
+                </div>
+                <div class="floating-badge">
+                    <p><span>1247+</span> clientes transformados</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="metrics">
+            <div class="metric-item">
+                <p class="metric-value">98%</p>
+                <p class="metric-label">Satisfação</p>
+            </div>
+            <div class="metric-item">
+                <p class="metric-value">15+</p>
+                <p class="metric-label">Protocolos exclusivos</p>
+            </div>
+            <div class="metric-item">
+                <p class="metric-value">10</p>
+                <p class="metric-label">Profissionais especialistas</p>
+            </div>
+            <div class="metric-item">
+                <p class="metric-value">24h</p>
+                <p class="metric-label">Agendamento digital</p>
+            </div>
+        </section>
+
+        <section id="servicos" class="services">
+            <header class="section-heading">
+                <p class="section-kicker">Serviços</p>
+                <h2>Alguns de nossos cuidados especiais</h2>
+                <p>Os tratamentos favoritos de quem busca sofisticação, resultados e uma experiência sensorial completa.</p>
+            </header>
+            <div class="service-grid">
+                <article class="service-card">
+                    <button class="favorite" type="button" aria-label="Favoritar serviço"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1599059426432-8a9999b2e4e6?auto=format&fit=crop&w=600&q=80" alt="Limpeza de pele premium">
+                    <h3>Limpeza Diamante</h3>
+                    <p>Renovação profunda com aparelhos de última geração para uma pele luminosa.</p>
+                    <div class="rating">
+                        <span>★★★★★</span>
+                        <small>(+500)</small>
+                    </div>
+                    <a class="btn-pill" href="#contato">Quero saber mais</a>
+                </article>
+                <article class="service-card">
+                    <button class="favorite" type="button" aria-label="Favoritar serviço"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1559599101-ef63f88cd870?auto=format&fit=crop&w=600&q=80" alt="Terapia corporal">
+                    <h3>Escultura Corporal 360º</h3>
+                    <p>Protocolos combinados que modelam, tonificam e revitalizam com conforto máximo.</p>
+                    <div class="rating">
+                        <span>★★★★★</span>
+                        <small>(+320)</small>
+                    </div>
+                    <a class="btn-pill" href="#contato">Quero saber mais</a>
+                </article>
+                <article class="service-card">
+                    <button class="favorite" type="button" aria-label="Favoritar serviço"><i class="fa-regular fa-heart"></i></button>
+                    <img src="https://images.unsplash.com/photo-1591369356044-70006765dba7?auto=format&fit=crop&w=600&q=80" alt="Skinbooster">
+                    <h3>Skin Glow Infusion</h3>
+                    <p>Bioestimulação com vitaminas inteligentes para hidratação intensa e textura impecável.</p>
+                    <div class="rating">
+                        <span>★★★★★</span>
+                        <small>(+280)</small>
+                    </div>
+                    <a class="btn-pill" href="#contato">Quero saber mais</a>
+                </article>
+                <article class="service-card highlight">
+                    <div class="badge">Destaque do dia</div>
+                    <h3>Experiência Signature</h3>
+                    <p>Uma imersão sensorial com diagnóstico personalizado, aromaterapia e protocolos sob medida.</p>
+                    <ul class="highlight-list">
+                        <li>Consultoria com dermospecialist</li>
+                        <li>Tratamento facial + corporal</li>
+                        <li>Follow-up digital em 7 dias</li>
+                    </ul>
+                    <a class="btn-pill" href="#contato">Reservar</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="avaliacoes" class="testimonials">
+            <header class="section-heading">
+                <p class="section-kicker">Depoimentos</p>
+                <h2>O que nossas clientes dizem</h2>
+                <p>Sensações reais de quem viveu a experiência Espaço Ruys.</p>
+            </header>
+            <div class="testimonial-layout">
+                <div class="testimonial-visual">
+                    <img src="https://images.unsplash.com/photo-1580915411954-282cb1c72c94?auto=format&fit=crop&w=800&q=80" alt="Profissional de estética">
+                    <div class="testimonial-caption">Equipe certificada e apaixonada pelo que faz.</div>
+                </div>
+                <div class="testimonial-list">
+                    <article class="testimonial-card">
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80" alt="Maria Silva">
+                            <div>
+                                <h3>Maria Silva</h3>
+                                <p>Cliente desde 2021</p>
+                            </div>
+                        </div>
+                        <p class="client-rating">★★★★★</p>
+                        <p class="client-feedback">“Atendimento impecável! Minha pele nunca esteve tão radiante. A sensação de cuidado é incrível.”</p>
+                    </article>
+                    <article class="testimonial-card">
+                        <div class="client-info">
+                            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=200&q=80" alt="Jaqueline Bittencourt">
+                            <div>
+                                <h3>Jaqueline Bittencourt</h3>
+                                <p>Cliente desde 2023</p>
+                            </div>
+                        </div>
+                        <p class="client-rating">★★★★★</p>
+                        <p class="client-feedback">“Ambiente acolhedor e protocolos surpreendentes. Saio renovada em cada sessão!”</p>
+                    </article>
+                    <a class="btn-outline" href="#contato">Ver mais depoimentos</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-contact">
+            <div class="faq">
+                <header class="section-heading compact">
+                    <p class="section-kicker">FAQ</p>
+                    <h2>Perguntas frequentes</h2>
+                </header>
+                <details open>
+                    <summary><span>Como agendar uma consulta?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p>Você pode agendar pelo WhatsApp, telefone ou preenchendo nosso formulário digital. Confirmamos seu horário em minutos.</p>
+                </details>
+                <details>
+                    <summary><span>Quais serviços vocês oferecem?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p>Do skincare avançado aos protocolos corporais integrados, com avaliações personalizadas para cada perfil.</p>
+                </details>
+                <details>
+                    <summary><span>Vocês atendem em domicílio?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p>Para clientes do plano Signature oferecemos atendimento premium em domicílio mediante agendamento prévio.</p>
+                </details>
+                <details>
+                    <summary><span>Existe acompanhamento pós-tratamento?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                    <p>Sim! Em até 7 dias nossa equipe entra em contato para avaliar resultados e orientar novos cuidados.</p>
+                </details>
+            </div>
+            <div class="contact-card" id="contato">
+                <h3>Como chegar</h3>
+                <p>Rua dos Lótus, 240 - Jardim Aurora, São Paulo</p>
+                <div class="map-wrapper">
+                    <iframe title="Mapa Espaço Ruys" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.456799792401!2d-46.65598102398763!3d-23.58819456359263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDM1JzE3LjUiUyA0NsKwMzknMTguMyJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="contact-actions">
+                    <a class="btn-gradient" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
+                        <span class="icon">
+                            <img src="imgs/whatsapp.png" alt="Ícone do WhatsApp">
+                        </span>
+                        Falar com a equipe
+                    </a>
+                    <a class="btn-outline" href="mailto:contato@espacorruys.com">contato@espacorruys.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2025 Clínica Ruys. Todos os direitos reservados.</p>
+        <div class="footer-social">
+            <a href="https://wa.me/5500000000000" aria-label="WhatsApp" target="_blank" rel="noopener">
+                <img src="imgs/whatsapp.png" alt="Ícone do WhatsApp">
+            </a>
+            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener">
+                <img src="imgs/instagram.png" alt="Ícone do Instagram">
+            </a>
+            <a href="https://www.tiktok.com" aria-label="TikTok" target="_blank" rel="noopener">
+                <img src="imgs/tiktok.png" alt="Ícone do TikTok">
+            </a>
+        </div>
+    </footer>
+
+    <a class="scroll-top" href="#inicio" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></a>
+    <a class="whatsapp-fab" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <img src="imgs/whatsapp.png" alt="Ícone do WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
